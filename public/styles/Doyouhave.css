@@ -1,0 +1,80 @@
+.dinner-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 150px;
+  background: #fffaf4;
+}
+
+/* Left content */
+.dinner-content {
+  flex: 1;
+}
+
+.dinner-content p {
+  margin: 20px 0;
+  color: #555;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+/* Right image */
+.dinner-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dinner-image img {
+  width: 550px;
+  max-width: 100%;
+  padding: 20px;
+}
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 1024px) {
+  .dinner-section {
+    padding: 50px 60px;
+    gap: 30px;
+  }
+
+  .dinner-image img {
+    width: 420px;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .dinner-section {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .dinner-content p {
+    max-width: 100%;
+  }
+
+  .dinner-image {
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .dinner-image img {
+    width: 100%;
+    max-width: 500px;
+    padding: 0;
+  }
+}
+
+/* ---------------- SMALL MOBILE ---------------- */
+@media (max-width: 480px) {
+  .dinner-section {
+    padding: 30px 15px;
+  }
+
+  .dinner-image img {
+    max-width: 350px;
+  }
+}

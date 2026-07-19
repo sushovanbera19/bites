@@ -1,0 +1,97 @@
+.chefs-section {
+  padding: 70px 80px;
+  text-align: center;
+}
+
+/* ---------- Grid ---------- */
+.chefs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* ---------- Card ---------- */
+.chef-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.chef-card:hover {
+  transform: translateY(-6px);
+}
+
+.chef-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.chef-card h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.chef-card p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ===============================
+   LARGE SCREENS (1200px+)
+================================ */
+@media (min-width: 1200px) {
+  .chefs-section {
+    padding: 80px 100px;
+  }
+}
+
+/* ===============================
+   TABLET (768px – 991px)
+================================ */
+@media (max-width: 991px) {
+  .chefs-section {
+    padding: 60px 40px;
+  }
+
+  .chefs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .chef-card h4 {
+    font-size: 17px;
+  }
+
+  .chef-card p {
+    font-size: 13px;
+  }
+}
+
+/* ===============================
+   MOBILE (≤ 767px)
+================================ */
+@media (max-width: 767px) {
+  .chefs-section {
+    padding: 40px 20px;
+  }
+
+  .chefs-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .chef-card {
+    padding: 18px;
+  }
+
+  .chef-card h4 {
+    font-size: 16px;
+  }
+
+  .chef-card p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,299 @@
+/* --- Global Styles --- */
+.contact-us-container {
+    color: #040404; 
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+/* --- Header Section --- */
+.page-header {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+    background: url('../assets/images/contact\ us\ banner.jpg') center/cover no-repeat;
+    
+}
+
+.header-background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+}
+
+.breadcrumb {
+    font-size: 0.9rem;
+    color: #ccc; 
+}
+
+.breadcrumb strong {
+    color: #fff;
+    font-weight: normal;
+}
+
+
+/* --- Main Content Section (Grid) --- */
+.main-content-section {
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr; 
+    gap: 40px;
+}
+
+/* Form Card Styling */
+.contact-form-card {
+    background-color: #fff; 
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+.contact-form-card h2 {
+    font-size: 1.2rem;
+    color: #777; 
+    margin-bottom: 5px;
+}
+
+.contact-form-card h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+    color: #111;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form-card input[type="text"],
+.contact-form-card input[type="email"],
+.contact-form-card textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #f0f0f0; 
+    border: 1px solid #ddd;
+    color: #333;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.contact-form-card textarea {
+    resize: vertical;
+}
+
+.contact-form-card input::placeholder,
+.contact-form-card textarea::placeholder {
+    color: #999;
+}
+
+.send-button {
+    background-color: #FFC107; 
+    color: #111; 
+    border: none; 
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: background-color 0.3s, color 0.3s;
+    width: 100%;
+    border-radius: 3px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.send-button:hover {
+    background-color: #e0a800; 
+    color: #000;
+}
+
+
+/* Contact Info and Map Styling */
+.description-text {
+    font-size: 0.95rem;
+    color: #555; 
+    margin-bottom: 40px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+    margin-bottom: 40px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-item .icon {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #FFC107; 
+}
+
+.detail-item h4 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #777; 
+    margin-bottom: 5px;
+}
+
+.detail-item p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333; 
+}
+
+.map-placeholder {
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    height: 250px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.map-placeholder .map-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.page-header h4 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff; 
+}
+
+/* --- Hire Us Section --- */
+.hire-us-section {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+    background: url('../assets/images/contact\ us\ banner.jpg') center/cover no-repeat;
+    margin-top: 50px;
+    
+ 
+    width: 1240px; 
+    margin-left: auto;  
+    margin-right: auto; 
+    
+}
+
+.hire-us-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65); 
+    z-index: 1;
+}
+
+.hire-us-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.hire-us-content .subtitle {
+    font-size: 0.9rem;
+    color: #FFC107; 
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+
+@media (max-width: 1040px) { 
+    .hire-us-section {
+        width: 90%; 
+    }
+}
+
+.start-button {
+    background-color: #FFC107; 
+    color: #111; 
+    border: none;
+    padding: 15px 40px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.start-button:hover {
+    background-color: #e0a800;
+}
+
+/* --- Custom Styling for Heading in Hire Us Section --- */
+
+.hire-us-section .hire-us-heading h2 {
+    font-size: 3rem; 
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #fff;   
+}
+
+.hire-us-section .hire-us-heading {
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    .hire-us-section .hire-us-heading h2 {
+        font-size: 2rem; /* responsive adjustment */
+    }
+}
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr; 
+    }
+}
+
+@media (max-width: 600px) {
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .contact-form-card {
+        padding: 30px;
+    }
+
+    .contact-form-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hire-us-content h2 {
+        font-size: 2rem;
+    }
+}

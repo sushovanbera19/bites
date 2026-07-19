@@ -1,0 +1,39 @@
+:root {
+  --color-bg: #fffaf4;
+  --color-accent: rgb(255, 182, 10);
+  --color-accent-dark: #e6a300;
+  --color-text: #222222;
+  --color-text-muted: #6f6f6f;
+  --color-border: #eee0cc;
+  --color-white: #ffffff;
+  --color-success: #2e9e5b;
+  --color-danger: #e0453e;
+  --color-warning: #f0a500;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 12px 28px rgba(0, 0, 0, 0.08);
+  --font-heading: "Varela Round", sans-serif;
+
+  background-color: #fffaf4;
+  padding: 0;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+

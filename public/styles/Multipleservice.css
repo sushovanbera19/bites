@@ -1,0 +1,80 @@
+.Mulservice {
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  row-gap: 10px;    /* vertical gap */
+  column-gap: 30px; /* horizontal gap */
+  margin-top: 20px;
+  flex-wrap: wrap;
+  
+}
+
+.Mulservice-img img {
+  width: 550px; /* adjust as needed */
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.Mulservice-content {
+  max-width: 500px;
+}
+
+.Mulservice-content p {
+  margin: 20px 0;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Fullbutton custom style for this section */
+
+
+.Mulservice-content .Fullbutton button:hover {
+  background-color: #e58e26;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .Mulservice {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .Mulservice-img img {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+.service-type-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* সব screen এ 2টা */
+  gap: 20px;
+}
+
+.service-type-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.service-type-button img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.service-type-button span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+
+

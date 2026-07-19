@@ -1,0 +1,205 @@
+
+.footer-container {
+ 
+  padding: 60px 20px;
+  font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif; 
+}
+
+.footer-content {
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+
+.footer-brand {
+  margin-bottom: 40px;
+}
+
+.brand-logo-text {
+  display: flex;
+  align-items: center;
+  font-size: 20px; 
+  font-weight: 500;
+}
+
+
+.logo-icon {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.orange-half {
+    color: #f7a049; 
+    margin-right: -4px; 
+    letter-spacing: -2px;
+}
+
+.brown-half {
+    color: #6d4d2b; /* Darker brown/font color */
+    margin-right: 8px;
+    letter-spacing: -1px;
+}
+
+.brand-name {
+    color: #6d4d2b;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.brand-divider {
+  border: none;
+  height: 2px;
+  background-color: #e0e0e0; 
+  margin: 10px 0 0 0;
+  width: 100%;
+}
+
+/* --- Columns Layout --- */
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px; /* Reduced gap for tighter layout */
+}
+
+.footer-column {
+  flex-grow: 1;
+  min-width: 150px;
+}
+
+/* --- Headings (Subscribe / Service / Quick Links etc.) --- */
+.column-title {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: -0.5px;
+}
+
+.bold-title {
+    font-weight: 700; /* Titles are very bold */
+}
+
+/* --- Links/List Styles --- */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px; /* Increased line spacing */
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: #666; /* Subtler link color */
+  font-size: 14px;
+  font-weight: 500; /* Not too thin */
+  transition: color 0.2s;
+}
+
+.footer-column a:hover {
+  color: #f7a049; 
+}
+
+/* --- Newsletter & Input Styles --- */
+.newsletter-section {
+  max-width: 300px; 
+}
+
+.email-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dcdcdc; /* Lighter border color for subtlety */
+  padding-bottom: 5px;
+}
+
+.email-input {
+  border: none;
+  background: none;
+  padding: 5px 0;
+  flex-grow: 1;
+  font-size: 14px;
+  color: #333;
+}
+
+.email-input::placeholder {
+    color: #999;
+}
+
+.email-input:focus {
+  outline: none;
+}
+
+.subscribe-button {
+  background-color: #f7a049; 
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: opacity 0.2s;
+}
+
+.subscribe-button:hover {
+    opacity: 0.8;
+}
+
+.arrow-icon {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* --- Social Links --- */
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px; /* Slightly larger circles */
+  height: 35px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid #dcdcdc; /* Lighter, subtler border */
+  color: #6d4d2b; /* Brownish text */
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+/* Coloring the last two social icons with the orange background */
+.social-links .colored-icon {
+    background-color: #f7a049; 
+    border-color: #f7a049;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .footer-columns {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-columns {
+    flex-direction: column;
+  }
+
+  .footer-column {
+    min-width: 100%;
+    margin-bottom: 20px;
+  }
+}

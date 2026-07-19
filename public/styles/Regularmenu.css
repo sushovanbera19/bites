@@ -1,0 +1,65 @@
+.center-heading {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Button group wrapper */
+.button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: nowrap;
+}
+
+/* Search buttons row */
+.search-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 1024px) {
+  .center-heading {
+    padding: 15px;
+  }
+
+  .button-group {
+    gap: 12px;
+  }
+
+  .search-buttons {
+    gap: 8px;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .button-group {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .search-buttons {
+    width: 100%;
+    justify-content: center;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .search-buttons::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ---------------- SMALL MOBILE ---------------- */
+@media (max-width: 480px) {
+  .center-heading {
+    padding: 10px;
+  }
+
+  .search-buttons {
+    gap: 6px;
+  }
+}

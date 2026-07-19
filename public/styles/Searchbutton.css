@@ -1,0 +1,7 @@
+.search-button button {
+    border: 3px solid rgb(255, 182, 10);
+    border-radius: 20px;
+    padding: 10px;
+    background: transparent;
+    cursor: pointer;
+}

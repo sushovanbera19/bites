@@ -1,0 +1,109 @@
+.customer-section {
+  padding: 70px 80px;
+  background: #fffaf4;
+}
+
+/* Header */
+.customer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* Cards wrapper */
+.customer-cards {
+  display: flex;
+  gap: 25px;
+}
+
+/* Single card */
+.customer-card {
+  flex: 1;
+  background: #f6d19c;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.customer-card p {
+  color: #010101;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* User info */
+.customer-user {
+  /* display: flex; */
+  align-items: center;
+  gap: 12px;
+}
+
+.customer-user img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.customer-user h4 {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Arrow buttons */
+.square-btn {
+  width: 40px !important;
+  height: 40px !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 1024px) {
+  .customer-section {
+    padding: 60px 50px;
+  }
+
+  .customer-cards {
+    gap: 20px;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+  .customer-section {
+    padding: 40px 20px;
+  }
+
+  .customer-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .customer-cards {
+    flex-direction: column;
+  }
+
+  .customer-card {
+    padding: 25px;
+  }
+}
+
+/* ---------------- SMALL MOBILE ---------------- */
+@media (max-width: 480px) {
+  .customer-section {
+    padding: 30px 15px;
+  }
+
+  .customer-card {
+    padding: 20px;
+  }
+
+  .customer-user h4 {
+    font-size: 14px;
+  }
+}
